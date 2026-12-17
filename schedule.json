@@ -3258,17 +3258,6 @@
     "time": "08:00"
   },
   {
-    "id": "evst07",
-    "account": "ballet",
-    "date": "2026-12-20",
-    "title": "ストーリー 12月のイベント7（04_4580_2人_踊り）",
-    "images": [
-      "story/ev12_07.jpg"
-    ],
-    "story": "story/ev12_07.jpg",
-    "time": "18:00"
-  },
-  {
     "id": "evst08",
     "account": "ballet",
     "date": "2026-12-21",
@@ -3324,6 +3313,17 @@
     "time": "08:00"
   },
   {
+    "id": "evst12b",
+    "account": "ballet",
+    "date": "2026-12-23",
+    "title": "ストーリー 12月のイベント12b（カナリアの精 もう1枚）",
+    "images": [
+      "story/ev12_12b.jpg"
+    ],
+    "story": "story/ev12_12b.jpg",
+    "time": "08:00"
+  },
+  {
     "id": "evst13",
     "account": "ballet",
     "date": "2026-12-23",
@@ -3332,6 +3332,17 @@
       "story/ev12_13.jpg"
     ],
     "story": "story/ev12_13.jpg",
+    "time": "18:00"
+  },
+  {
+    "id": "evst13b",
+    "account": "ballet",
+    "date": "2026-12-23",
+    "title": "ストーリー 12月のイベント13b（スターズ女性 もう1枚）",
+    "images": [
+      "story/ev12_13b.jpg"
+    ],
+    "story": "story/ev12_13b.jpg",
     "time": "18:00"
   },
   {
@@ -3365,6 +3376,17 @@
       "story/ev12_16.jpg"
     ],
     "story": "story/ev12_16.jpg",
+    "time": "08:00"
+  },
+  {
+    "id": "evst16b",
+    "account": "ballet",
+    "date": "2026-12-25",
+    "title": "ストーリー 12月のイベント16b（スターズ男性 もう1枚）",
+    "images": [
+      "story/ev12_16b.jpg"
+    ],
+    "story": "story/ev12_16b.jpg",
     "time": "08:00"
   },
   {
